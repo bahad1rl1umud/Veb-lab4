@@ -1,0 +1,44 @@
+/*body{
+    background-color: yellow;
+    background-image: url(https://studyinazerbaijan.edu.az/_next/image?url=https%3A%2F%2Fstudyinazerbaijan.s3.amazonaws.com%2Funiversity%2Fimages%2FAzTU_1.png&w=1080&q=75);
+    background-size: auto;
+    background-repeat: no-repeat;
+}*/
+
+/*.card{
+
+    background: red;
+    width: 200px;
+    padding: 200px;
+    align-items: center;
+    gap: 20px;
+    display: flex;
+    justify-content: end;
+    
+}
+
+.qutu{
+
+    background: blue;
+    width: 25px;
+    padding: 25px;
+
+
+}*/
+
+.card2{
+    background: gray;
+    width: 50px;
+    padding: 60px;
+    text-align: center;
+    margin: auto;
+
+}
+
+.img{
+
+    width: 45px;
+    padding: 50px;
+
+}
+
